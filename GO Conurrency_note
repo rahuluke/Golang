@@ -1,0 +1,27 @@
+
+// GO CONCURRENCY - QUICK NOTES
+
+// 1. Goroutine (go):
+//    Runs a function concurrently (like another worker).
+
+// 2. WaitGroup (sync.WaitGroup):
+//    Waits until all goroutines finish.
+//    - Add(1) = Register a goroutine.
+//    - Done() = Goroutine finished.
+//    - Wait() = Wait for all goroutines.
+
+// 3. Defer:
+//    Executes a function when the current function returns.
+//    Example: defer wg.Done()
+
+// 4. Mutex (sync.Mutex):
+//    Protects shared data from concurrent modifications.
+//    - Lock()   = Acquire the lock.
+//    - Unlock() = Release the lock.
+//    Only one goroutine can hold the same Mutex at a time.
+
+// REMEMBER:
+// Goroutine = Worker
+// WaitGroup = Wait for workers
+// Defer = Execute at function exit
+// Mutex = Protect shared data
